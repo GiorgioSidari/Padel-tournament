@@ -11,6 +11,8 @@ import java.util.List;
 public final class StampaTabellone {
 
     private static final int LARGHEZZA_NOME = 26;
+    private static final String FORMATO_SQUADRA = "  %-" + LARGHEZZA_NOME + "s %-4s  ";
+    private static final int LARGHEZZA_RIQUADRO = FORMATO_SQUADRA.formatted("", "").length();
     private static final int LARGHEZZA_TITOLO = 92;
     private static final String LINEA_SEMIFINALE = "─".repeat(69);
 
@@ -83,16 +85,21 @@ public final class StampaTabellone {
     }
 
     private void stampaPartita(Partita partita, String rientro) {
-        out.println(rientro + "┌─────────────────────────────────────┐");
-        stampaSquadra(partita.squadraA(), rientro);
-        out.println(rientro + "│          vs                        │");
-        stampaSquadra(partita.squadraB(), rientro);
-        out.println(rientro + "└─────────────────────────────────────┘");
+        String bordo = "─".repeat(LARGHEZZA_RIQUADRO);
+        out.println(rientro + "┌" + bordo + "┐");
+        stampaRiga(rigaSquadra(partita.squadraA()), rientro);
+        stampaRiga("          vs", rientro);
+        stampaRiga(rigaSquadra(partita.squadraB()), rientro);
+        out.println(rientro + "└" + bordo + "┘");
     }
 
-    private void stampaSquadra(Squadra squadra, String rientro) {
-        out.printf("%s│  %-" + LARGHEZZA_NOME + "s %-4s  │%n",
-                rientro, tronca(squadra.nome(), LARGHEZZA_NOME), "(G" + squadra.girone() + ")");
+    private void stampaRiga(String contenuto, String rientro) {
+        out.printf("%s│%-" + LARGHEZZA_RIQUADRO + "s│%n", rientro, contenuto);
+    }
+
+    private static String rigaSquadra(Squadra squadra) {
+        return FORMATO_SQUADRA.formatted(
+                tronca(squadra.nome(), LARGHEZZA_NOME), "(G" + squadra.girone() + ")");
     }
 
     private static String centra(String testo, int larghezza) {

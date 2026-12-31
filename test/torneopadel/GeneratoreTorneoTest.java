@@ -32,7 +32,10 @@ class GeneratoreTorneoTest {
         file = Files.writeString(cartella.resolve("torneo.txt"), risorsa("torneo.txt"));
     }
 
-    /** L'output atteso è stato prodotto dalla versione del programma precedente al refactoring. */
+    /**
+     * L'output atteso è stato prodotto dalla versione del programma precedente al refactoring,
+     * correggendo poi solo la larghezza dei riquadri nell'albero degli ottavi.
+     */
     @Test
     void produceLOutputAtteso() throws IOException {
         assertEquals(risorsa("output_atteso.txt"), esegui(RISPOSTE));
