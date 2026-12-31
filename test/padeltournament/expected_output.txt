@@ -1,0 +1,448 @@
+
+  ┌─ RANKING TIEBREAK - GROUP 2 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) Caco Brothers
+    2) 609
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) Caco Brothers
+  │    2) 609
+  │  Enter 1 or 2:   └─────────────────────────────────────────────────────────────────
+
+  ┌─ RANKING TIEBREAK - GROUP 2 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) I Guerrieri di Capestrano
+    2) Red Devils
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) I Guerrieri di Capestrano
+  │    2) Red Devils
+  │  Enter 1 or 2:   └─────────────────────────────────────────────────────────────────
+
+  ┌─ RANKING TIEBREAK - GROUP 3 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) Rimastino lavico
+    2) 411
+    3) Abc
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) Rimastino lavico
+  │    2) 411
+  │  Enter 1 or 2:   │  Who won the head-to-head between:
+  │    1) Rimastino lavico
+  │    2) Abc
+  │  Enter 1 or 2:   │  Who won the head-to-head between:
+  │    1) 411
+  │    2) Abc
+  │  Enter 1 or 2:   │
+  │  [Criteria 3+4: identical set and game difference for:]
+  │    - Rimastino lavico  (dSet=+1, dGame=+4)
+  │    - 411  (dSet=+1, dGame=+4)
+  │    - Abc  (dSet=+1, dGame=+4)
+  │
+  │  [Criterion 5: COIN TOSS]
+  │  Complete tie. Who won the coin toss?
+  │    1) Rimastino lavico
+  │    2) 411
+  │    3) Abc
+  │  Enter the number of the winning team:   │
+  │  [Criterion 5: COIN TOSS]
+  │  Complete tie. Who won the coin toss?
+  │    1) Rimastino lavico
+  │    2) Abc
+  │  Enter the number of the winning team:   └─────────────────────────────────────────────────────────────────
+
+  ┌─ RANKING TIEBREAK - GROUP 4 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) assedisajeager
+    2) Real Crescenzago
+    3) Taralli & Peroni
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) assedisajeager
+  │    2) Real Crescenzago
+  │  Enter 1 or 2:   │  Who won the head-to-head between:
+  │    1) assedisajeager
+  │    2) Taralli & Peroni
+  │  Enter 1 or 2:   │  Who won the head-to-head between:
+  │    1) Real Crescenzago
+  │    2) Taralli & Peroni
+  │  Enter 1 or 2:   └─────────────────────────────────────────────────────────────────
+
+  ┌─ RANKING TIEBREAK - GROUP 5 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) The Pedro Files
+    2) Collo Dolente
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) The Pedro Files
+  │    2) Collo Dolente
+  │  Enter 1 or 2:   └─────────────────────────────────────────────────────────────────
+
+  ┌─ RANKING TIEBREAK - GROUP 6 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) Yokopoko Mayoko
+    2) A chicchi
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) Yokopoko Mayoko
+  │    2) A chicchi
+  │  Enter 1 or 2:   └─────────────────────────────────────────────────────────────────
+
+  ┌─ RANKING TIEBREAK - GROUP 7 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) Scarsenal F.C.
+    2) PADELla
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) Scarsenal F.C.
+  │    2) PADELla
+  │  Enter 1 or 2:   └─────────────────────────────────────────────────────────────────
+
+  ┌─ RANKING TIEBREAK - GROUP 7 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) i vez
+    2) Due salti in padella
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) i vez
+  │    2) Due salti in padella
+  │  Enter 1 or 2:   └─────────────────────────────────────────────────────────────────
+
+  ┌─ RANKING TIEBREAK - GROUP 8 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) Scamarcio2
+    2) Peach & Daisy
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) Scamarcio2
+  │    2) Peach & Daisy
+  │  Enter 1 or 2:   └─────────────────────────────────────────────────────────────────
+
+  ┌─ RANKING TIEBREAK - GROUP 8 ─────────────────────────────
+  │  The following teams are tied on wins:
+    1) Los tikkio's
+    2) Manzibbq
+  │
+  │  [Criterion 2: HEAD-TO-HEAD]
+  │  Who won the head-to-head between:
+  │    1) Los tikkio's
+  │    2) Manzibbq
+  │  Enter 1 or 2:   └─────────────────────────────────────────────────────────────────
+
+  [The tiebreak answers have been saved to the file.]
+  [They will not be asked again on the next run.]
+
+╔═════════════════════════════════════════════╗
+║  CAMPLUS PADEL CUP 2026 - MEN'S TOURNAMENT  ║
+╚═════════════════════════════════════════════╝
+
+== GROUP 1 =======================================================
+  Pos Team                              W  dSet  dGame
+  1.  Los Mercenarios                   3    +4    +10
+  2.  Iberian Brothers                  2    +1     +3
+  3.  I Padelle                         1    -1     -5
+  4.  I bricchioncelli                  0    -4     -8
+
+== GROUP 2 =======================================================
+  Pos Team                              W  dSet  dGame
+  1.  Caco Brothers                     3    +5    +12
+  2.  609                               3    +5    +12
+  3.  I Guerrieri di Capestrano         0    -2     -7
+  4.  Red Devils                        0    -8    -17
+
+== GROUP 3 =======================================================
+  Pos Team                              W  dSet  dGame
+  1.  411                               2    +1     +4
+  2.  Abc                               2    +1     +4
+  3.  Rimastino lavico                  2    +1     +4
+  4.  Niente popo di meno che           0    -3    -10
+
+== GROUP 4 =======================================================
+  Pos Team                              W  dSet  dGame
+  1.  assedisajeager                    2    +2     +7
+  2.  Taralli & Peroni                  2    +2     -1
+  3.  Real Crescenzago                  2    +2     +4
+  4.  Los Pollos Hermanos               0    -6    -10
+
+== GROUP 5 =======================================================
+  Pos Team                              W  dSet  dGame
+  1.  Mediterraneo Caliente             3    +6    +14
+  2.  The Pedro Files                   2    +2     +5
+  3.  Collo Dolente                     2    +2     +5
+  4.  Ferdi & Fede                      0   -10    -24
+
+== GROUP 6 =======================================================
+  Pos Team                              W  dSet  dGame
+  1.  Rramarri marroni                  3    +3     +7
+  2.  Smash or Pass                     2    +2     +5
+  3.  Yokopoko Mayoko                   1    -1     -4
+  4.  A chicchi                         1    -1     -4
+
+== GROUP 7 =======================================================
+  Pos Team                              W  dSet  dGame
+  1.  Scarsenal F.C.                    2    +3     +9
+  2.  PADELla                           2    +3     +5
+  3.  i vez                             1    -2     -6
+  4.  Due salti in padella              1    -4     -8
+
+== GROUP 8 =======================================================
+  Pos Team                              W  dSet  dGame
+  1.  Scamarcio2                        2    +2     +5
+  2.  Peach & Daisy                     2    +2     +5
+  3.  Los tikkio's                      1    -1     -4
+  4.  Manzibbq                          1    -3     -6
+
+
+  OVERALL RANKING - FIRST PLACE
+  Rank Team                              W  dSet  dGame  Group
+  ---------------------------------------------------------------------------
+  1.   Mediterraneo Caliente             3    +6    +14  G5
+  2.   Caco Brothers                     3    +5    +12  G2
+  3.   Los Mercenarios                   3    +4    +10  G1
+  4.   Rramarri marroni                  3    +3     +7  G6
+  5.   Scarsenal F.C.                    2    +3     +9  G7
+  6.   assedisajeager                    2    +2     +7  G4
+  7.   Scamarcio2                        2    +2     +5  G8
+  8.   411                               2    +1     +4  G3
+
+  OVERALL RANKING - SECOND PLACE
+  Rank Team                              W  dSet  dGame  Group
+  ---------------------------------------------------------------------------
+  1.   609                               3    +5    +12  G2
+  2.   PADELla                           2    +3     +5  G7
+  3.   The Pedro Files                   2    +2     +5  G5
+  4.   Smash or Pass                     2    +2     +5  G6
+  5.   Peach & Daisy                     2    +2     +5  G8
+  6.   Taralli & Peroni                  2    +2     -1  G4
+  7.   Abc                               2    +1     +4  G3
+  8.   Iberian Brothers                  2    +1     +3  G1
+
+  OVERALL RANKING - THIRD PLACE
+  Rank Team                              W  dSet  dGame  Group
+  ---------------------------------------------------------------------------
+  1.   Collo Dolente                     2    +2     +5  G5
+  2.   Real Crescenzago                  2    +2     +4  G4
+  3.   Rimastino lavico                  2    +1     +4  G3
+  4.   Yokopoko Mayoko                   1    -1     -4  G6
+  5.   Los tikkio's                      1    -1     -4  G8
+  6.   I Padelle                         1    -1     -5  G1
+  7.   i vez                             1    -2     -6  G7
+  8.   I Guerrieri di Capestrano         0    -2     -7  G2
+
+  OVERALL RANKING - FOURTH PLACE
+  Rank Team                              W  dSet  dGame  Group
+  ---------------------------------------------------------------------------
+  1.   A chicchi                         1    -1     -4  G6
+  2.   Manzibbq                          1    -3     -6  G8
+  3.   Due salti in padella              1    -4     -8  G7
+  4.   Niente popo di meno che           0    -3    -10  G3
+  5.   I bricchioncelli                  0    -4     -8  G1
+  6.   Los Pollos Hermanos               0    -6    -10  G4
+  7.   Red Devils                        0    -8    -17  G2
+  8.   Ferdi & Fede                      0   -10    -24  G5
+
+╔═══════════════════════════════╗
+║  PLAYOFFS 2nd vs 3rd (art.9)  ║
+╚═══════════════════════════════╝
+
+  Matchups:
+    PO.1:  609                            (2nd #1)   vs   I Guerrieri di Capestrano      (3rd #8)
+    PO.2:  PADELla                        (2nd #2)   vs   i vez                          (3rd #7)
+    PO.3:  The Pedro Files                (2nd #3)   vs   I Padelle                      (3rd #6)
+    PO.4:  Smash or Pass                  (2nd #4)   vs   Los tikkio's                   (3rd #5)
+    PO.5:  Peach & Daisy                  (2nd #5)   vs   Yokopoko Mayoko                (3rd #4)
+    PO.6:  Taralli & Peroni               (2nd #6)   vs   Rimastino lavico               (3rd #3)
+    PO.7:  Abc                            (2nd #7)   vs   Real Crescenzago               (3rd #2)
+    PO.8:  Iberian Brothers               (2nd #8)   vs   Collo Dolente                  (3rd #1)
+
+  Results:
+    PO.1:  609                          vs I Guerrieri di Capestrano     =>  609
+    PO.2:  PADELla                      vs i vez                         =>  i vez
+    PO.3:  The Pedro Files              vs I Padelle                     =>  The Pedro Files
+    PO.4:  Smash or Pass                vs Los tikkio's                  =>  Los tikkio's
+    PO.5:  Peach & Daisy                vs Yokopoko Mayoko               =>  Peach & Daisy
+    PO.6:  Taralli & Peroni             vs Rimastino lavico              =>  Taralli & Peroni
+    PO.7:  Abc                          vs Real Crescenzago              =>  Real Crescenzago
+    PO.8:  Iberian Brothers             vs Collo Dolente                 =>  Collo Dolente
+
+╔══════════════════════════════════════════╗
+║  GOLD TOURNAMENT - ROUND OF 16 (art.10)  ║
+╚══════════════════════════════════════════╝
+
+  Match   Team A                             Team B                        
+  ---------------------------------------------------------------------------
+  R16.1   Mediterraneo Caliente          vs  Collo Dolente                 
+  R16.2   Caco Brothers                  vs  Real Crescenzago              
+  R16.3   Los Mercenarios                vs  Taralli & Peroni              
+  R16.4   Rramarri marroni               vs  Peach & Daisy                 
+  R16.5   Scarsenal F.C.                 vs  Los tikkio's                  
+  R16.6   assedisajeager                 vs  The Pedro Files               
+  R16.7   Scamarcio2                     vs  i vez                         
+  R16.8   411                            vs  609                           
+
+  ╔════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║                                 GOLD BRACKET - ROUND OF 16                                 ║
+  ╚════════════════════════════════════════════════════════════════════════════════════════════╝
+
+  ┌─ SEMIFINAL 1 ─────────────────────────────────────────────────────────────────────
+  │
+  │   ┌─ QUARTERFINAL 1 (Winner R16.1 vs Winner R16.8)
+  │   │
+  │   │   ┌───────────────────────────────────┐
+  │   │   │  Mediterraneo Caliente      (G5)  │
+  │   │   │          vs                       │
+  │   │   │  Collo Dolente              (G5)  │
+  │   │   └───────────────────────────────────┘
+  │   │
+  │   │   ┌───────────────────────────────────┐
+  │   │   │  411                        (G3)  │
+  │   │   │          vs                       │
+  │   │   │  609                        (G2)  │
+  │   │   └───────────────────────────────────┘
+  │   │
+  │   │
+  │   └─ QUARTERFINAL 4 (Winner R16.4 vs Winner R16.5)
+  │
+  │       ┌───────────────────────────────────┐
+  │       │  Rramarri marroni           (G6)  │
+  │       │          vs                       │
+  │       │  Peach & Daisy              (G8)  │
+  │       └───────────────────────────────────┘
+  │
+  │       ┌───────────────────────────────────┐
+  │       │  Scarsenal F.C.             (G7)  │
+  │       │          vs                       │
+  │       │  Los tikkio's               (G8)  │
+  │       └───────────────────────────────────┘
+  │
+  │
+  └─────────── FINAL ─── Winner SF1  vs  Winner SF2
+  ┌───────────
+  │
+  └─ SEMIFINAL 2 ─────────────────────────────────────────────────────────────────────
+
+      ┌─ QUARTERFINAL 2 (Winner R16.2 vs Winner R16.7)
+      │
+      │   ┌───────────────────────────────────┐
+      │   │  Caco Brothers              (G2)  │
+      │   │          vs                       │
+      │   │  Real Crescenzago           (G4)  │
+      │   └───────────────────────────────────┘
+      │
+      │   ┌───────────────────────────────────┐
+      │   │  Scamarcio2                 (G8)  │
+      │   │          vs                       │
+      │   │  i vez                      (G7)  │
+      │   └───────────────────────────────────┘
+      │
+      │
+      └─ QUARTERFINAL 3 (Winner R16.3 vs Winner R16.6)
+
+          ┌───────────────────────────────────┐
+          │  Los Mercenarios            (G1)  │
+          │          vs                       │
+          │  Taralli & Peroni           (G4)  │
+          └───────────────────────────────────┘
+
+          ┌───────────────────────────────────┐
+          │  assedisajeager             (G4)  │
+          │          vs                       │
+          │  The Pedro Files            (G5)  │
+          └───────────────────────────────────┘
+
+
+╔════════════════════════════════════════════╗
+║  SILVER TOURNAMENT - ROUND OF 16 (art.11)  ║
+╚════════════════════════════════════════════╝
+
+  Match   Team A                             Team B                        
+  ---------------------------------------------------------------------------
+  R16.1   A chicchi                      vs  I Guerrieri di Capestrano     
+  R16.2   Manzibbq                       vs  PADELla                       
+  R16.3   Due salti in padella           vs  I Padelle                     
+  R16.4   Niente popo di meno che        vs  Smash or Pass                 
+  R16.5   I bricchioncelli               vs  Yokopoko Mayoko               
+  R16.6   Los Pollos Hermanos            vs  Rimastino lavico              
+  R16.7   Red Devils                     vs  Abc                           
+  R16.8   Ferdi & Fede                   vs  Iberian Brothers              
+
+  ╔════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║                                SILVER BRACKET - ROUND OF 16                                ║
+  ╚════════════════════════════════════════════════════════════════════════════════════════════╝
+
+  ┌─ SEMIFINAL 1 ─────────────────────────────────────────────────────────────────────
+  │
+  │   ┌─ QUARTERFINAL 1 (Winner R16.1 vs Winner R16.8)
+  │   │
+  │   │   ┌───────────────────────────────────┐
+  │   │   │  A chicchi                  (G6)  │
+  │   │   │          vs                       │
+  │   │   │  I Guerrieri di Capestrano  (G2)  │
+  │   │   └───────────────────────────────────┘
+  │   │
+  │   │   ┌───────────────────────────────────┐
+  │   │   │  Ferdi & Fede               (G5)  │
+  │   │   │          vs                       │
+  │   │   │  Iberian Brothers           (G1)  │
+  │   │   └───────────────────────────────────┘
+  │   │
+  │   │
+  │   └─ QUARTERFINAL 4 (Winner R16.4 vs Winner R16.5)
+  │
+  │       ┌───────────────────────────────────┐
+  │       │  Niente popo di meno che    (G3)  │
+  │       │          vs                       │
+  │       │  Smash or Pass              (G6)  │
+  │       └───────────────────────────────────┘
+  │
+  │       ┌───────────────────────────────────┐
+  │       │  I bricchioncelli           (G1)  │
+  │       │          vs                       │
+  │       │  Yokopoko Mayoko            (G6)  │
+  │       └───────────────────────────────────┘
+  │
+  │
+  └─────────── FINAL ─── Winner SF1  vs  Winner SF2
+  ┌───────────
+  │
+  └─ SEMIFINAL 2 ─────────────────────────────────────────────────────────────────────
+
+      ┌─ QUARTERFINAL 2 (Winner R16.2 vs Winner R16.7)
+      │
+      │   ┌───────────────────────────────────┐
+      │   │  Manzibbq                   (G8)  │
+      │   │          vs                       │
+      │   │  PADELla                    (G7)  │
+      │   └───────────────────────────────────┘
+      │
+      │   ┌───────────────────────────────────┐
+      │   │  Red Devils                 (G2)  │
+      │   │          vs                       │
+      │   │  Abc                        (G3)  │
+      │   └───────────────────────────────────┘
+      │
+      │
+      └─ QUARTERFINAL 3 (Winner R16.3 vs Winner R16.6)
+
+          ┌───────────────────────────────────┐
+          │  Due salti in padella       (G7)  │
+          │          vs                       │
+          │  I Padelle                  (G1)  │
+          └───────────────────────────────────┘
+
+          ┌───────────────────────────────────┐
+          │  Los Pollos Hermanos        (G4)  │
+          │          vs                       │
+          │  Rimastino lavico           (G3)  │
+          └───────────────────────────────────┘
+
