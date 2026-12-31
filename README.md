@@ -19,9 +19,11 @@ A Java command-line tool for managing the knockout stage of the **Camplus Padel 
 ## Build and run
 
 ```bash
-javac TorneoPadel.java
-java TorneoPadel tournament.txt
+javac -encoding UTF-8 -d out/cli -sourcepath src src/TorneoPadel.java
+java -cp out/cli TorneoPadel tournament.txt
 ```
+
+To run the JUnit 5 tests, open the project in IntelliJ IDEA, right-click the `test` folder and choose **Run 'All Tests'**.
 
 ## Input file format
 
@@ -84,18 +86,17 @@ When two or more teams in a group are tied on wins, the following criteria are a
 
 ## Code structure
 
-| Class / inner class | Responsibility |
-|----------------------|----------------|
-| `Squadra` | Team data model |
-| `Partita` | Record representing a matchup (team A vs team B) |
-| `DatiTorneo` | Container for parsed data (groups + playoff results) |
-| `TieBreakStore` | Storage and persistence of tiebreaker answers |
-| `ConsoleIO` | Safe terminal input reading |
-| `FileParser` | Input file parsing |
-| `FileWriter` | Writing tiebreaker data back to the file |
-| `TieBreakResolver` | Complete tiebreaker resolution logic |
-| `Classifiche` | Overall ranking computation by position |
-| `Printer` | Console formatting and output (standings, brackets, trees) |
+`src/TorneoPadel.java` is the entry point; everything else is in `src/torneopadel/`, one class per file.
+
+| Package | Responsibility |
+|---------|----------------|
+| `torneopadel` | `GeneratoreTorneo`, which runs the tournament phases in order, and `TorneoException` |
+| `modello` | Data model: teams, groups, playoffs, matches, brackets |
+| `classifica` | Group sorting with tiebreaker criteria, and overall rankings |
+| `tiebreak` | Tiebreaker answers, their keys, and the `ArbitroTieBreak` interface |
+| `tabellone` | Playoff matchups and Gold/Silver round of 16 |
+| `file` | Reading the input file and saving tiebreaker answers |
+| `console` | User prompts and formatted output |
 
 ## Sample output
 
